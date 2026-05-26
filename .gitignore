@@ -1,0 +1,29 @@
+# Private Google files
+credentials.json
+token.json
+
+# Local app data
+calendar.db
+calendars.json
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
